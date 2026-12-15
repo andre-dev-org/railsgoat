@@ -1,1 +1,1 @@
-not_a_github_token = 'ghp_ThisIsNotARealTokenJustATestValue123'
+not_a_github_token = ''
